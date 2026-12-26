@@ -1051,6 +1051,46 @@ body:has(.tokyo) #panel .body:has(#deskPrefs){padding:12px 16px 18px}
  .tokyo #detail{position:absolute;inset:0;max-height:100%;height:100%}
  .tokyo aside #program{right:6px}
 }
+
+#seatLook,#seatTools{display:none}
+.deckMode .map>:not(#airport,#seatLook,#seatTools,#paText,#toast,#credits){display:none!important}
+.deckMode #seatLook{display:block;position:absolute;inset:0;touch-action:none;cursor:grab;z-index:3}
+.deckMode #seatLook:active{cursor:grabbing}
+.deckMode #seatTools{position:absolute;left:50%;transform:translateX(-50%);top:8px;max-width:calc(100% - 12px);display:flex;align-items:center;z-index:4;color:#e4effb;background:#0d1826ec;border:1px solid #526476;padding:3px;gap:3px;user-select:none}
+#seatTools div{display:flex;align-items:center;gap:12px;padding:0 10px;font:12px var(--base);white-space:nowrap}
+#seatId{font:600 14px var(--mono);color:#9fe7ff;white-space:pre}
+#seatTools button{min-width:33px;height:32px;white-space:nowrap;border:1px solid #3f5061;background:#233346;color:#dbeeff;padding:0 9px;font:12px var(--base)}
+#seatTools button:hover,#seatTools button:focus-visible{background:#385571}
+#seatTools #seatExit{border-color:#8095a7}
+#seatTools #instruments{margin-left:4px}
+.deckMode #toast{z-index:6}
+.deckMode #credits{z-index:4;bottom:0;font-size:9px;background:#09101991}
+#deckPicker button{display:grid;grid-template-columns:1fr 1fr 1.35fr 1.2fr;align-items:center;width:100%;text-align:left;gap:5px;padding:11px 6px;border-bottom:1px solid #445163;font:12px var(--base);color:#e1eaf3;background:#192533}
+#deckPicker button:hover,#deckPicker button:focus-visible{background:#24435b}
+#deckPicker b{color:var(--clr);font:600 14px var(--mono)}
+#deckPicker em{text-align:right;font-style:normal}
+.tokyo #detail .viewActions [data-cmd=pilot]{border-color:#5292a9;color:#99eaff}
+.tokyo #detail .viewActions:has([data-cmd=pilot]) button{padding-inline:5px}
+.tokyo #detail .viewActions:has([data-cmd=pilot]) [data-cmd=center] svg{display:none}
+@media(max-width:1050px){
+ #seatTools div{flex-direction:column;align-items:flex-start;gap:1px;font-size:11px}
+ #seatTools button{padding:0 6px}
+ .tokyo .switchView button{padding-inline:6px}
+}
+@media(max-width:720px){
+ .tokyo .switchView button{padding-inline:5px;font-size:11px}
+ .tokyo .switchView{left:54%}
+ #seatTools div{padding:0 4px}
+ #seatTools #seatId{font-size:12px}
+ #seatTools button{padding:0 5px;min-width:30px}
+ #seatTools #instruments{margin:0}
+}
+@media(max-width:370px){
+ .tokyo .switchView button{font-size:10px;padding-inline:4px}
+ #seatTools div{padding:0 1px}
+ #seatTools #seatPhase{max-width:90px;overflow:hidden;text-overflow:ellipsis}
+ #seatTools button{padding:0 3px;min-width:27px}
+}
 </style>
 <style>#voiceButton *,#audio *{pointer-events:none}</style></head>
 <body>
@@ -1255,5 +1295,5 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     retry.onclick=()=>location.reload();
   }
 }
-)({"core":{"file":"tower-4f767e49b96e.bin","size":17220451},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
+)({"core":{"file":"tower-0d345eff4cde.bin","size":17230824},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
 </script></body></html>
