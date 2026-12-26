@@ -905,6 +905,152 @@ body #paText:before{content:'PA  ';color:#85eeff;font-family:Consolas,monospace}
 @media(max-width:935px){
  #groundSwitches button{padding:0 6px;gap:6px;font-size:11px}
 }
+
+/* Tokyo controller desk */
+.tokyo :is(button,summary,input):focus-visible{outline:2px solid #83e4ff;outline-offset:-2px}
+.tokyo #boardToggle,.tokyo #mobileTab{height:32px;gap:6px;font-size:12px;background:#202e40;border:1px solid #495c71;color:#cedceb}
+.tokyo #boardToggle{padding:0 9px}
+.tokyo #boardToggle[aria-expanded=true]{color:#9ee8ff;border-color:#528ca8}
+.tokyo :is(#boardToggle,#mobileTab) svg{width:17px;height:17px}
+.tokyo #boardToggle:hover,.tokyo #mobileTab:hover{background:#28435b}
+.tokyo aside .boardHead{padding:6px 9px;gap:5px;margin:0;flex:none}
+.tokyo aside #area:not([hidden]){padding:0;margin-left:auto;gap:2px}
+.tokyo #area strong,.tokyo #focusFlight,.tokyo #guide{display:none}
+.tokyo aside #area button{height:28px;padding:0 7px}
+.tokyo aside #program{margin:0;padding:0 10px;height:30px;flex:none;background:#1b2737}
+.tokyo aside #program:hover{background:#28435b}
+.tokyo #flightFind{display:flex;align-items:center;gap:7px;padding:0 7px;height:32px;flex:none;background:#0e1723;border:1px solid #43566a;margin:7px 8px;color:#a9becf}
+.tokyo #flightFind:focus-within{border-color:var(--teal)}
+.tokyo #flightFind svg{width:16px;height:16px;flex:none}
+.tokyo #flightQuery{padding:0;outline:none;min-width:0;flex:1;height:100%;border:0;color:#eff8ff;font:13px var(--base);background:transparent}
+.tokyo #flightQuery::-webkit-search-cancel-button{display:none}
+.tokyo #flightQuery::placeholder{color:#9aafc2}
+.tokyo #matchCount{font:12px var(--mono);color:#96e9ff}
+.tokyo #eraseQuery{height:100%;width:32px;margin-right:-7px}
+.tokyo #flightFind kbd{border:1px solid #42546a;font:12px var(--mono);padding:1px 5px}
+.tokyo #flightFind:focus-within kbd,.tokyo #eraseQuery:not([hidden])+kbd{display:none}
+.tokyo aside .tabs{flex:none}
+.tokyo aside .tabs button{height:32px;white-space:nowrap;gap:3px;flex:1}
+.tokyo aside .tabs [data-filter=action]{flex:1.36}
+.tokyo #actionCount{color:var(--alert);font:600 13px var(--mono)}
+.tokyo #noResults{height:48px;flex:none;color:#90e1ff;font-size:13px}
+.tokyo #noResults:not([hidden])+#list:empty:after{display:none}
+.tokyo aside #list .frow.candidate{outline:1px solid #83e4ff;outline-offset:-1px;background:#263e54}
+.tokyo aside #list .frow .state,.tokyo #list .leftFlight small{font-size:12px}
+.tokyo #list .frow .rwTag{font:12px var(--mono)}
+.tokyo aside #list .frow.active{border-color:var(--clr);background:#183c50}
+.tokyo .summary{min-height:34px}
+.tokyo #detail{border-top:2px solid var(--clr);padding:5px 10px 7px;max-height:56%;background:#182534;overscroll-behavior:contain}
+.tokyo #detail .detailTitle{gap:6px;font-size:18px;position:sticky;top:-5px;z-index:1;background:#182534;padding:4px 0;margin:-4px 0}
+.tokyo #detail .detailTitle>svg{display:none}
+.tokyo #detail .detailTitle .icon{margin-left:0;width:30px;height:30px;flex:none}
+.tokyo #detail .detailTitle .comTag{margin-left:auto;min-height:28px}
+.tokyo #detail .route{font-size:14px;gap:7px;margin:1px 0 4px}
+.tokyo #detail .spotLink{font-size:12px;margin-left:auto;min-height:26px}
+.tokyo #detail .metrics{padding:5px 0;margin:0}
+.tokyo #detail .metrics small{margin:0}
+.tokyo #detail .orders{gap:4px;margin:6px 0}
+.tokyo #detail .orders:empty,.tokyo #detail .comLine:empty{display:none}
+.tokyo #detail .orders button{padding:0 6px;min-height:32px;font-size:12px}
+.tokyo #detail .viewActions button{background:#192c3f;color:#c4e5ff}
+.tokyo #detail .orders button:hover{border-color:#b0deff}
+.tokyo #detail .detailNote{margin:3px 0;color:#ffdc9f}
+.tokyo #detail details{border-top:1px solid #3e5269}
+.tokyo #detail summary{font-size:12px;line-height:30px;cursor:pointer;color:#acdfff}
+.tokyo #detail summary:hover{color:white}
+.tokyo #detail .foldDesk{display:none}
+.tokyo #detail .profile{width:100%}
+.tokyo #radioBox #messages button[data-station]{width:100%;padding:0;color:inherit;font:inherit;justify-content:flex-start;background:none;text-decoration:underline;text-decoration-color:#ffffff40;text-underline-offset:3px}
+.tokyo #radioBox #messages button[data-station]:hover{text-decoration-color:currentColor}
+.tokyo #toast{top:54px;pointer-events:none}
+body:has(.tokyo) #panel .dialogHeading{position:sticky;top:0;z-index:3;padding:10px 14px}
+body:has(.tokyo) #panel .body:has(#deskPrefs){padding:12px 16px 18px}
+@media(min-height:575px){#deskPrefs~section{min-height:316px}}
+#deskPrefs{display:grid;grid-template-columns:1fr 1fr 1fr 1.55fr;gap:2px;margin:0 0 12px}
+#deskPrefs button{min-height:36px;font-size:13px;color:#cedeec;background:#202e40;border:1px solid #3e4d61;white-space:nowrap}
+#deskPrefs button[aria-pressed=true]{color:#b5f1ff;background:#144866;border-color:#50d7ff}
+#deskPrefs~section .settingRow{padding-inline:10px}
+#deskPrefs~section .sourceBtn{margin:6px 0;min-height:34px}
+#deskPrefs~section h3{margin:12px 0 6px}
+#deskPrefs~section .seg{margin-bottom:6px}
+#deskPrefs~section #reset{margin-top:20px}
+@media(min-width:1030px){
+ .tokyo header .toolGroup #audio,.tokyo header .toolGroup #settings{width:auto;padding:0 7px;gap:6px;font-size:12px}
+ .tokyo #audio:after{content:'音声'}
+ .tokyo #settings:after{content:'設定'}
+ .tokyo header #paButton{height:30px}
+}
+.tokyo #attention:not([hidden]){left:124px;top:10px;height:30px;border:1px solid var(--alert)}
+@media(min-width:721px){
+ .app.tokyo:not(.fullMap){grid-template-columns:minmax(0,1fr) clamp(306px,23vw,360px)}
+ .app.tokyo.fullMap{grid-template-columns:minmax(0,1fr)}
+ .tokyo.fullMap aside{display:none}
+ .tokyo header{gap:11px;padding-inline:11px}
+ .tokyo .rate button,.tokyo header button.icon{height:30px;min-width:31px}
+ .tokyo .switchView button{height:30px}
+ .tokyo #auto{height:32px}
+}
+@media(max-width:1100px){
+ .tokyo header{gap:5px;padding-inline:6px}
+ .tokyo #boardToggle{font-size:0;gap:0;padding-inline:6px}
+ .tokyo #attention:not([hidden]){left:10px;top:48px}
+ .tokyo:has(#attention:not([hidden])) :is(#skyControls,#groundSwitches){top:84px}
+}
+@media(min-width:721px) and (max-width:935px){
+ .app.tokyo:not(.fullMap){grid-template-columns:minmax(0,1fr) 282px}
+ .tokyo #detail .comTag svg{display:none}
+ .tokyo #detail .detailTitle{gap:4px}
+ .tokyo .switchView{left:53%}
+}
+@media(max-width:720px){
+ .app.tokyo{grid-template-columns:minmax(0,1fr);grid-template-rows:52px minmax(0,1fr) clamp(198px,39dvh,370px)}
+ .app.tokyo.fullMap{grid-template-rows:52px minmax(0,1fr) 42px}
+ .tokyo #boardToggle,.tokyo #flightFind kbd{display:none}
+ .tokyo aside .boardHead{display:flex;padding:4px 6px;height:42px;gap:4px}
+ .tokyo .boardHead h2{font-size:12px}
+ .tokyo aside #mobileTab{display:flex;width:34px}
+ .tokyo aside #program{position:absolute;right:43px;top:5px;width:62px;padding:0;justify-content:center;border:1px solid #485c71;height:32px}
+ .tokyo aside #program :is(span,strong,svg){display:none}
+ .tokyo aside #program b{margin:0}
+ .tokyo aside #area:not([hidden]){margin-right:64px}
+ .tokyo aside #area button{height:32px;padding-inline:5px}
+ .tokyo #flightFind{height:35px;margin:5px 6px}
+ .tokyo #flightQuery{font-size:16px}
+ .tokyo #flightQuery::placeholder{font-size:13px}
+ .tokyo aside .tabs button{height:35px}
+ .tokyo aside #list .frow{min-height:42px}
+ .tokyo.fullMap aside>:not(.boardHead,#program),.tokyo:not(.fullMap) aside:has(#detail:not([hidden]))>:not(#detail){display:none}
+ .tokyo.fullMap aside #detail{display:none}
+ .tokyo #detail{position:static;min-height:0;max-height:100%;height:100%;padding-bottom:max(9px,env(safe-area-inset-bottom))}
+ .tokyo #detail .orders button{min-height:35px}
+ .tokyo #detail .detailTitle .icon,.tokyo #detail .foldDesk{display:flex;width:34px;height:34px;flex:none}
+ .tokyo #detail .foldDesk svg{width:18px;height:18px}
+ .tokyo #detail .detailTitle .comTag svg{display:none}
+ .tokyo #detail summary{line-height:36px}
+ .tokyo .switchView button{height:30px;font-size:12px;padding:0 8px}
+ .tokyo #auto{height:32px}
+ .tokyo #skyControls{top:48px}
+ .tokyo #radioBox.closed{bottom:14px}
+ .tokyo #toast{top:auto;bottom:55px;max-width:90%;white-space:normal;text-align:center}
+ .tokyo #detail .detailTitle{font-size:16px;gap:4px}
+}
+@media(max-width:360px){
+ .tokyo #area button span{display:none}
+ .tokyo .switchView button{padding:0 4px}
+ .tokyo header{gap:2px;padding-inline:2px}
+ .tokyo #detail .detailTitle .icon,.tokyo #detail .foldDesk{width:28px}
+ .tokyo #detail .detailTitle{gap:2px}
+ .tokyo #detail .detailTitle .comTag{font-size:11px;padding-inline:3px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ .app.tokyo:not(.fullMap){grid-template-columns:minmax(0,1fr) 276px;grid-template-rows:45px minmax(0,1fr)}
+ .app.tokyo.fullMap{grid-template-columns:minmax(0,1fr);grid-template-rows:45px minmax(0,1fr)}
+ .tokyo.fullMap aside{display:none}
+ .tokyo #boardToggle{display:flex}
+ .tokyo aside #mobileTab{display:none}
+ .tokyo #detail{position:absolute;inset:0;max-height:100%;height:100%}
+ .tokyo aside #program{right:6px}
+}
 </style>
 <style>#voiceButton *,#audio *{pointer-events:none}</style></head>
 <body>
@@ -1109,5 +1255,5 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     retry.onclick=()=>location.reload();
   }
 }
-)({"core":{"file":"tower-534481ef86d8.bin","size":17216740},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
+)({"core":{"file":"tower-4f767e49b96e.bin","size":17220451},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
 </script></body></html>
