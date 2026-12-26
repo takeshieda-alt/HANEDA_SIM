@@ -889,6 +889,13 @@ body #panel .airportRow.active{border-left:3px solid var(--teal)}
 }
 
 body #jetNose[aria-pressed=true]{background:#274852!important;color:#aff0fe!important;border-color:#7ab8ce!important}
+
+body #paButton{height:27px;min-width:31px;padding:0 5px;background:#162331;border:1px solid #596b80;color:#94a3b6;font:600 13px Consolas,monospace;border-radius:0}
+body #paButton[aria-checked=true]{border-color:#67b8c7;color:#9af2ff;background:#143745}
+body #paText{position:absolute;top:58px;left:50%;transform:translateX(-50%);max-width:min(580px,85%);width:max-content;padding:6px 10px;background:#0b1929eb;pointer-events:none;z-index:6;color:#daeaf4;font:14px/1.55 var(--base);border-left:2px solid #79d8e6}
+body #paText:before{content:'PA  ';color:#85eeff;font-family:Consolas,monospace}
+#paPreview:not(:empty){padding:6px 0;font-size:14px;line-height:1.6;color:#c8edff}
+@media(max-width:670px){body header #paButton{display:none}body #paText{top:86px}}
 </style>
 <style>#voiceButton *,#audio *{pointer-events:none}</style></head>
 <body>
@@ -909,6 +916,7 @@ body #jetNose[aria-pressed=true]{background:#274852!important;color:#aff0fe!impo
  <i class="div"></i>
  <div class="toolGroup">
   <button class="icon" id="audio" data-i="mute" aria-label="サウンドをオン" title="サウンド"></button>
+  <button hidden id="paButton" role="switch" aria-label="空港の搭乗案内" aria-checked="true">PA</button>
   <button class="icon" id="settings" data-i="settings" aria-label="設定" title="設定"></button>
   <button class="icon" id="help" data-i="help" aria-label="遊び方" title="遊び方"></button>
  </div>
@@ -970,6 +978,7 @@ body #jetNose[aria-pressed=true]{background:#274852!important;color:#aff0fe!impo
   <div id="messages" title="クリックで交信履歴を展開 / 縮小"></div>
  </section>
  <div id="toast" class="glass" role="status"></div>
+ <div id="paText" role="status" hidden></div>
 </main>
 <aside>
  <div class="boardHead" data-i="list"><h2>運航リスト</h2><span id="count">9</span><button id="focusFlight" hidden>選択便に戻る</button></div>
@@ -1024,7 +1033,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
   const retry = panel.querySelector('button');
   const speechClips = [{},{},{}], pilotClips = [{},{},{}];
   const requests = new Map();
-  const lang = Number(new URLSearchParams(location.search).get('voice'));
+  const lang = Number(new URLSearchParams(location.search).get('voice')??0);
   const index = n => n===3 ? 2 : n===1 ? 1 : 0;
   const total = core.size + voices[index(lang)].size;
   let loaded = 0;
@@ -1087,5 +1096,5 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     retry.onclick=()=>location.reload();
   }
 }
-)({"core":{"file":"tower-93b66042f483.bin","size":17196770},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
+)({"core":{"file":"tower-edaf665ed37b.bin","size":17206162},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
 </script></body></html>
