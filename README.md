@@ -1,8 +1,8 @@
 # Haneda Tower
 
-## [▶ ブラウザでプレイ](https://takeshieda-alt.github.io/haneda-tower-play/)
+## [▶ ブラウザでプレイ](https://takeshieda-alt.github.io/HANEDA_SIM/)
 
-[日本語の管制音声で開始](https://takeshieda-alt.github.io/haneda-tower-play/?voice=1) · [English radio](https://takeshieda-alt.github.io/haneda-tower-play/?voice=0) · [中文通话](https://takeshieda-alt.github.io/haneda-tower-play/?voice=3)
+[日本語の管制音声で開始](https://takeshieda-alt.github.io/HANEDA_SIM/?voice=1) · [English radio](https://takeshieda-alt.github.io/HANEDA_SIM/?voice=0) · [中文通话](https://takeshieda-alt.github.io/HANEDA_SIM/?voice=3)
 
 羽田・成田をはじめ国内外の空港の運航を自動で再現する航空管制シミュレータです。機体を選択して便の情報や飛行経路を確認できます。
 
