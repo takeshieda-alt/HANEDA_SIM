@@ -896,6 +896,15 @@ body #paText{position:absolute;top:58px;left:50%;transform:translateX(-50%);max-
 body #paText:before{content:'PA  ';color:#85eeff;font-family:Consolas,monospace}
 #paPreview:not(:empty){padding:6px 0;font-size:14px;line-height:1.6;color:#c8edff}
 @media(max-width:670px){body header #paButton{display:none}body #paText{top:86px}}
+
+#groundSwitches{position:absolute;left:10px;top:46px;display:flex}
+#groundSwitches button{height:28px;padding:0 9px;gap:8px;font-size:12px;white-space:nowrap}
+#groundSwitches button+button{border-left:1px solid #5a6170}
+#groundSwitches button[aria-checked=false]{color:#a5afbc}
+#groundSwitches:not([hidden])+#attention{left:10px;top:82px}
+@media(max-width:935px){
+ #groundSwitches button{padding:0 6px;gap:6px;font-size:11px}
+}
 </style>
 <style>#voiceButton *,#audio *{pointer-events:none}</style></head>
 <body>
@@ -924,6 +933,10 @@ body #paText:before{content:'PA  ';color:#85eeff;font-family:Consolas,monospace}
 <main class="map">
  <canvas id="airport" aria-label="羽田空港の運航マップ。機体を選択して指示できます。"></canvas>
  <button id="auto" class="glass auto" role="switch" aria-checked="true" data-i="tower"><span>自動管制</span><i class="switch"></i></button>
+ <div id="groundSwitches" class="glass" role="group" aria-label="空港の地図表示" hidden>
+  <button type="button" role="switch" data-ground="taxi" title="拡大時に誘導路名を表示">誘導路名<i class="switch"></i></button>
+  <button type="button" role="switch" data-ground="spots" title="拡大時にスポット番号を表示">スポット番号<i class="switch"></i></button>
+ </div>
  <button id="attention" class="glass" hidden></button>
  <button id="mapWind" class="glass" aria-haspopup="dialog"></button>
  <div id="skyControls" class="glass" hidden>
@@ -1096,5 +1109,5 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     retry.onclick=()=>location.reload();
   }
 }
-)({"core":{"file":"tower-70dcd1832ed2.bin","size":17216636},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
+)({"core":{"file":"tower-534481ef86d8.bin","size":17216740},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
 </script></body></html>
