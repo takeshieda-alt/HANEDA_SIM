@@ -584,6 +584,7 @@ header .wind:after{content:'';width:6px;height:6px;transform:translateY(-2px) ro
 #orbitPanel>div,#orbitPanel label{display:flex;align-items:center;gap:9px;font-size:12px;line-height:1.6}
 #orbitPanel b{font-size:14px}
 #orbitPanel label{padding:6px 0}
+#orbitPanel #buildingFocus{flex:1;min-width:0;width:0;background:#0e1924;border:1px solid #4d6578;color:#d8e8f2;font:inherit;padding:4px 7px;border-radius:2px;cursor:pointer}
 #orbitPanel label span{font:600 13px var(--mono);width:3.2em;text-align:right;color:var(--teal)}
 #orbitPanel input{min-width:0;flex:1;accent-color:var(--teal);cursor:pointer}
 #orbitPanel small{font-size:11px;color:#a6c2d4}
@@ -1174,6 +1175,7 @@ body:has(.tokyo) #panel .body:has(#deskPrefs){padding:12px 16px 18px}
  <div class="switchView glass"><button data-view="airport" data-i="plane" title="空港の3Dビュー"><span class="view3d">空港 3D</span></button><button data-view="top" data-i="map" title="真上から見る">真上</button><button data-view="wide" data-i="target" title="広域レーダー">広域</button></div><button type="button" class="compass" aria-label="北を上に戻す" title="北を上に戻す（傾きと倍率を維持）"><svg viewBox="0 0 54 64"><circle cx="27" cy="36" r="23" stroke="#edfbfff0" stroke-width="1.1" fill="#12365155"/><path d="M27 13V17M50 36H46M27 59V55M4 36H8" stroke="white"/><g transform="rotate(0 27 36)" stroke="none"><path fill="white" d="M27 19L34 40 27 37 20 40Z"/><path fill="#b9d8e4" d="M27 52L34 40 27 37 20 40Z"/></g><text x="22.5" y="10" fill="white" stroke="none" font-size="12" font-weight="700">N</text></svg></button>
  <section id="orbitPanel" class="glass" hidden aria-label="3D 視点">
   <div class="orbitHead"><b>3D 視点</b><button id="orbitClose" data-i="x" aria-label="閉じる"></button></div>
+  <label for="buildingFocus">施設へ移動<select id="buildingFocus" aria-label="施設へ移動"></select></label>
   <div id="anglePresets" role="group" aria-label="固定アングル">
    <button data-angle="standard" id="orbitReset" title="標準の角度に戻す"><svg viewBox="0 0 32 24"><path d="M2 15 16 7 30 15 16 22Z M16 16V3 M12 7 16 3 20 7"/></svg>標準</button>
    <button data-angle="iso" title="等角投影で見る"><svg viewBox="0 0 32 24"><path d="M16 1.5 25 6.75V17.25L16 22.5 7 17.25V6.75Z M7 6.75 16 12 25 6.75 M16 12V22.5"/></svg>アイソメ</button>
@@ -1317,5 +1319,5 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     retry.onclick=()=>location.reload();
   }
 }
-)({"core":{"file":"tower-6cd6867879a1.bin","size":17284207},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
+)({"core":{"file":"tower-b7ff48b25a78.bin","size":17449738},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
 </script></body></html>
