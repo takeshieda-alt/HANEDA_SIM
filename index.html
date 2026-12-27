@@ -1092,6 +1092,16 @@ body:has(.tokyo) #panel .body:has(#deskPrefs){padding:12px 16px 18px}
  #seatTools button{padding:0 4px;min-width:27px}
  #seatTools #seatPhase{overflow:hidden;text-overflow:ellipsis;max-width:100px}
 }
+@media(max-width:415px){
+ #seatTools #seatPhase{max-width:75px}
+ #seatTools button{padding-inline:3px;min-width:25px;font-size:11px}
+ #seatTools div{padding:0 1px}
+ #seatTools #seatId{font-size:10px}
+}
+@media(max-width:350px){
+ .deckMode #seatTools{flex-wrap:wrap;justify-content:center;width:96%}
+ #seatTools div{width:100%;justify-content:center;flex-direction:row;gap:8px}
+}
 @media(max-width:374px){
  .tokyo .switchView button{padding-inline:3px;font-size:10px}
  .tokyo .switchView{left:58%}
@@ -1307,5 +1317,5 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
     retry.onclick=()=>location.reload();
   }
 }
-)({"core":{"file":"tower-2b21146ee092.bin","size":17239371},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
+)({"core":{"file":"tower-59c5cea3a18b.bin","size":17245653},"voices":[{"file":"radio-en-e9b4dce09328.bin","size":16836988},{"file":"radio-ja-c33187d3812b.bin","size":15220978},{"file":"radio-zh-5e442ffb148b.bin","size":14519201}]});
 </script></body></html>
